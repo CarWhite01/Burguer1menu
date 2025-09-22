@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: black;
+    font-family: "Poppins", sans-serif;
+    color: white;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Corrección: Cambiar .navdar a .navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+}
+
+/* Corrección: Cambiar .navdar a .navbar */
+.menu {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    z-index: 1000;
+    top: 20px;
+    left: 0;
+    right: 0;
+}
+
+.menu-1 {
+    margin-right: 100px;
+}
+
+.menu-2 {
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+}
+
+/* Corrección: Cambiar width de 0px a 150px */
+.logo-1 {
+    width: 150px;
+}
+
+.logo-2 {
+    width: 150px;
+}
+
+.socials {
+    display: flex;
+}
+
+.social {
+    margin: 0 10px;
+    height: 40px;
+    width: 40px;
+    border: 1px solid #db241b;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.social:hover {
+    background-color: #db241b;
+}
+
+.social img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Corrección: Cambiar .navdar a .navbar */
+.menu .navbar ul li {
+    position: relative;
+    float: left;
+}
+
+/* Corrección: Cambiar .navdar a .navbar */
+.menu .navbar ul li a {
+    color: #fff;
+    font-size: 18px;
+    padding: 20px;
+    display: block;
+    transition: 0.3s;
+}
+
+/* Corrección: Cambiar .navdar a .navbar */
+.menu .navbar ul li a:hover {
+    color: #db241b;
+    transition: 0.3s;
+}
+
+/* Corrección: Cambiar selector "menu" a ".menu" */
+.menu-icono {
+    width: 30px;
+    display: none;
+}
+
+/* Corrección: Cambiar selector "menu" a ".menu" */
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+
+/* Corrección: Cambiar .slider-txt a .slider-text */
+.header-content {
+    margin-top: 200px;
+    padding-bottom: 50px;
+}
+
+.slider {
+    display: flex;
+    align-items: center;
+}
+
+/* Corrección: Cambiar .slider-txt a .slider-text */
+.slider-text {
+    margin-left: 85px;
+    width: 50%;
+}
+
+/* Corrección: Cambiar .slider-txt a .slider-text */
+.slider-text h1 {
+    font-size: 70px;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
