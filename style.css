@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
 
+/* ----- ESTILOS GENERALES ----- */
 * {
     margin: 0;
     padding: 0;
@@ -9,9 +10,9 @@
 }
 
 body {
-    background-color: black;
+    background-color: #0d0d0d;
     font-family: "Poppins", sans-serif;
-    color: white;
+    color: #fff;
 }
 
 .container {
@@ -20,51 +21,46 @@ body {
     padding: 0 20px;
 }
 
-/* Corrección: Cambiar .navdar a .navbar */
+/* ----- NAVEGACIÓN ----- */
 .navbar {
     display: flex;
     justify-content: center;
-}
-
-/* Corrección: Cambiar .navdar a .navbar */
-.menu {
+    align-items: center;
     position: absolute;
-    display: flex;
-    justify-content: center;
-    z-index: 1000;
     top: 20px;
     left: 0;
     right: 0;
+    z-index: 1000;
+}
+
+.menu-1, .menu-2 {
+    flex: 1;
 }
 
 .menu-1 {
-    margin-right: 100px;
+    text-align: right;
+    margin-right: 20px;
 }
 
 .menu-2 {
-    margin-left: 100px;
-    display: flex;
-    align-items: center;
+    text-align: left;
+    margin-left: 20px;
 }
 
-/* Corrección: Cambiar width de 0px a 150px */
-.logo-1 {
+.logo-1, .logo-2 {
     width: 150px;
-}
-
-.logo-2 {
-    width: 150px;
+    margin: 0 40px;
 }
 
 .socials {
     display: flex;
+    gap: 10px;
 }
 
 .social {
-    margin: 0 10px;
     height: 40px;
     width: 40px;
-    border: 1px solid #db241b;
+    border: 1px solid #ff4e50;
     border-radius: 50%;
     display: flex;
     justify-content: center;
@@ -73,7 +69,8 @@ body {
 }
 
 .social:hover {
-    background-color: #db241b;
+    background-color: #ff4e50;
+    transform: scale(1.1);
 }
 
 .social img {
@@ -81,62 +78,422 @@ body {
     height: 20px;
 }
 
-/* Corrección: Cambiar .navdar a .navbar */
-.menu .navbar ul li {
-    position: relative;
-    float: left;
+.menu .navbar ul {
+    display: flex;
+    gap: 20px;
 }
 
-/* Corrección: Cambiar .navdar a .navbar */
 .menu .navbar ul li a {
     color: #fff;
     font-size: 18px;
-    padding: 20px;
+    padding: 10px;
     display: block;
     transition: 0.3s;
 }
 
-/* Corrección: Cambiar .navdar a .navbar */
 .menu .navbar ul li a:hover {
-    color: #db241b;
-    transition: 0.3s;
+    color: #ff4e50;
 }
 
-/* Corrección: Cambiar selector "menu" a ".menu" */
 .menu-icono {
     width: 30px;
     display: none;
 }
 
-/* Corrección: Cambiar selector "menu" a ".menu" */
 .menu label {
     cursor: pointer;
     display: none;
 }
 
-/* Corrección: Cambiar .slider-txt a .slider-text */
+/* ----- HEADER Y SLIDER PRINCIPAL ----- */
+header {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 100px;
+}
+
 .header-content {
-    margin-top: 200px;
-    padding-bottom: 50px;
+    margin-top: 0;
 }
 
 .slider {
     display: flex;
+    flex-direction: column;
     align-items: center;
+    text-align: center;
+    padding-bottom: 50px;
 }
 
-/* Corrección: Cambiar .slider-txt a .slider-text */
 .slider-text {
-    margin-left: 85px;
-    width: 50%;
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 20px;
 }
 
-/* Corrección: Cambiar .slider-txt a .slider-text */
 .slider-text h1 {
     font-size: 70px;
     color: #fff;
     text-transform: uppercase;
     font-weight: 800;
     line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.slider-text p {
+    font-size: 16px;
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+.slider-img {
+    width: 100%;
+    max-width: 700px;
+}
+
+.slider-img img {
+    width: 100%;
+    display: block;
+}
+
+.botonoes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn-1 {
+    background-color: #ff4e50;
+    color: #fff;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-1:hover {
+    background-color: #db241b;
+}
+
+/* Nuevos estilos para el precio en el slider */
+.product-price-slider {
+    font-size: 2em;
+    font-weight: bold;
+    color: #ff4e50;
+    margin-top: -50px; /* Ajusta la posición vertical */
     margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* ----- PRODUCTOS (TABS) ----- */
+.products {
+    padding: 100px 0;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tabs input {
+    display: none;
+}
+
+.tabs label {
+    font-size: 24px;
+    font-weight: 600;
+    color: #aaa;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-bottom: 2px solid transparent;
+}
+
+.tabs label:hover {
+    color: #fff;
+}
+
+.tabs input:checked + label {
+    color: #fff;
+    border-bottom: 2px solid #ff4e50;
+}
+
+.tab {
+    width: 100%;
+    display: none;
+}
+
+.tabs input:checked ~ .tab {
+    display: block;
+    animation: fadein 0.5s;
+}
+
+@keyframes fadein {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.swiper-container {
+    padding-bottom: 50px;
+}
+
+.product {
+    text-align: center;
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.product-img h4 {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ff4e50;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.product-img {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.product-img img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.3s;
+}
+
+.product-img:hover img {
+    transform: scale(1.05);
+}
+
+.product-txt h4 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.product-txt p {
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 10px;
+}
+
+.product-txt .price {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #ff4e50;
+}
+
+/* ----- SECCIÓN DE INFORMACIÓN ----- */
+.info {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.info-img img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+.info-txt h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.info-txt p {
+    font-size: 16px;
+    color: #ddd;
+    margin-bottom: 30px;
+}
+
+.btn-2 {
+    background-color: #fff;
+    color: #0d0d0d;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-2:hover {
+    background-color: #ccc;
+}
+
+/* ----- HORARIO Y MAPA ----- */
+.Horario {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.horario-info h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.Horario-txt {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.Horario-txt .txt {
+    width: 250px;
+}
+
+.Horario-txt .txt h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #ff4e50;
+}
+
+.Horario-txt .txt p {
+    font-size: 14px;
+    color: #ddd;
+}
+
+.map {
+    width: 100%;
+    height: 400px;
+    border: none;
+    margin-top: 50px;
+}
+
+/* ----- FOOTER ----- */
+.footer {
+    padding: 50px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer .logo-2 {
+    width: 150px;
+}
+
+.footer .links {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer .links h4 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ff4e50;
+}
+
+.footer .links ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer .links ul li a {
+    color: #999;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer .links ul li a:hover {
+    color: #fff;
+}
+
+/* ----- RESPONSIVE DESIGN ----- */
+@media (max-width: 991px) {
+    .menu label, .menu-icono {
+        display: block;
+    }
+
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-color: rgba(0, 0, 0, 0.9);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transform: translateY(-100%);
+        transition: transform 0.5s;
+    }
+
+    .menu:checked + label .menu-icono {
+        display: none;
+    }
+    
+    .menu:checked + label + .navbar {
+        transform: translateY(0);
+    }
+
+    .menu-1, .menu-2 {
+        text-align: center;
+        margin: 0;
+        flex: none;
+    }
+
+    .menu-1 ul, .menu-2 ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .menu .navbar ul li a {
+        padding: 15px;
+    }
+    
+    .logo-1, .socials {
+        display: none;
+    }
+
+    .logo-2 {
+        margin: 20px 0;
+    }
+
+    .socials.footer-socials {
+        display: flex;
+    }
+
+    .slider {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-top: 50px;
+    }
+
+    .slider-text {
+        order: 2;
+    }
+
+    .slider-img {
+        order: 1;
+        margin-bottom: 20px;
+    }
+    
+    .header-content {
+        margin-top: 150px;
+    }
+
+    .Horario-txt {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer .links {
+        align-items: center;
+    }
 }
